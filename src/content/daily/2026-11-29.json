@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T21:20:44.743Z",
+  "curationFlag": "uncurated-fallback",
+  "sourcesUsed": [
+    "Hacker News",
+    "Hacker News (agents)",
+    "GitHub · recently active",
+    "arXiv cs.CL",
+    "arXiv cs.LG",
+    "Anthropic (news)",
+    "OpenAI",
+    "Hugging Face",
+    "Simon Willison",
+    "Sebastian Raschka"
+  ],
+  "audio": {
+    "mp3": "/audio/daily/2026-11-29.mp3",
+    "vtt": "/audio/daily/2026-11-29.vtt",
+    "transcript": "Today's AI engineering briefing. Item 1: Show HN: Flat fee inference limited by speed, not tokens. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 2: vectorize-io/hindsight. Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens. Item 3: ruvnet/ruflo. Relevant to Loop Engineering. Matched Loop Engineering on: agent, agent harness, claude code, workflow. Read it through that lens. Item 4: PrimeIntellect-ai/prime-agent. Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens. Item 5: Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise - XDA. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 6: datasette-charts 0.4a0. Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens.",
+    "available": true
+  },
+  "lessons": [
+    {
+      "id": "show-hn-flat-fee-inference-limited-by-speed-not--0",
+      "headline": "Show HN: Flat fee inference limited by speed, not tokens",
+      "sourceLinks": [
+        {
+          "title": "Show HN: Flat fee inference limited by speed, not tokens",
+          "url": "https://wideband.dev/app?promo=HACKERNEWS",
+          "source": "Hacker News",
+          "type": "discussion",
+          "publishedAt": "2026-11-29T18:35:17Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News.",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 21,
+          "comments": 20
+        }
+      }
+    },
+    {
+      "id": "vectorize-io-hindsight-1",
+      "headline": "vectorize-io/hindsight",
+      "sourceLinks": [
+        {
+          "title": "vectorize-io/hindsight",
+          "url": "https://github.com/vectorize-io/hindsight",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-11-29T17:02:34Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: Hindsight: Agent Memory That Learns",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens.",
+      "module": "state-memory-durable-workflows",
+      "secondaryModules": [
+        "conversation-context-engineering",
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched State, Memory & Durability on: agent memory.",
+      "tags": [
+        "agent memory"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 64141,
+          "forks": 7420
+        }
+      }
+    },
+    {
+      "id": "ruvnet-ruflo-2",
+      "headline": "ruvnet/ruflo",
+      "sourceLinks": [
+        {
+          "title": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-11-29T07:31:16Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: 🌊 The original agent harness.",
+        "Repository description: Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems.",
+        "Repository description: Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, agent harness, claude code, workflow. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [
+        "rag-retrieval",
+        "conversation-context-engineering"
+      ],
+      "moduleRationale": "Matched Loop Engineering on: agent, agent harness, claude code, workflow.",
+      "tags": [
+        "agent",
+        "agent harness",
+        "claude code",
+        "workflow"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 82658,
+          "forks": 9737
+        }
+      }
+    },
+    {
+      "id": "primeintellect-ai-prime-agent-3",
+      "headline": "PrimeIntellect-ai/prime-agent",
+      "sourceLinks": [
+        {
+          "title": "PrimeIntellect-ai/prime-agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-11-29T04:37:25Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, prime-agent, workflow.",
+      "tags": [
+        "agent",
+        "prime-agent",
+        "workflow"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 22959,
+          "forks": 2539
+        }
+      }
+    },
+    {
+      "id": "anthropic-says-claude-is-not-sabotaging-your-ai--4",
+      "headline": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise - XDA",
+      "sourceLinks": [
+        {
+          "title": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise - XDA",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Sun, 29 Nov 2026 07:35:23 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise XDA",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "datasette-charts-0-4a0-5",
+      "headline": "datasette-charts 0.4a0",
+      "sourceLinks": [
+        {
+          "title": "datasette-charts 0.4a0",
+          "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-11-27T23:57:17+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet.",
+        "I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design.",
+        "This release addresses those, which should make building additional chart plugins a whole lot more ergonomic."
+      ],
+      "whyItMatters": "Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens.",
+      "module": "tools-skills-plugins-mcp",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Skills, Plugins & MCP on: plugin.",
+      "tags": [
+        "plugin"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    }
+  ]
+}
