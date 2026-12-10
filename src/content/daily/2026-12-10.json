@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:16:32.803Z",
+  "curationFlag": "uncurated-fallback",
+  "sourcesUsed": [
+    "Hacker News",
+    "Hacker News (agents)",
+    "arXiv cs.CL",
+    "arXiv cs.LG",
+    "OpenAI",
+    "Hugging Face",
+    "Simon Willison",
+    "Sebastian Raschka"
+  ],
+  "audio": {
+    "mp3": "/audio/daily/2026-12-10.mp3",
+    "vtt": "/audio/daily/2026-12-10.vtt",
+    "transcript": "Today's AI engineering briefing. Item 1: Google AI Ultra plan in eligible coding agents. Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens. Item 2: Rex: Mitchell Hashimoto's New Terminal Built for AI Coding Agents. Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens. Item 3: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9). Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens. Item 4: datasette-llama-server-mac 1.1.1a0. Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens. Item 5: datasette-llama-server 0.1a0. Relevant to Model Efficiency. Matched Model Efficiency on: gguf, llama.cpp. Read it through that lens. Item 6: Cooperation Bench: Tools Are Easy, People Are Hard. Relevant to Loop Engineering. Matched Loop Engineering on: agent. Read it through that lens.",
+    "available": true
+  },
+  "lessons": [
+    {
+      "id": "google-ai-ultra-plan-in-eligible-coding-agents-0",
+      "headline": "Google AI Ultra plan in eligible coding agents",
+      "sourceLinks": [
+        {
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-09T22:38:06Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, coding agent.",
+      "tags": [
+        "agent",
+        "coding agent"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 76,
+          "comments": 86
+        }
+      }
+    },
+    {
+      "id": "rex-mitchell-hashimoto-s-new-terminal-built-for--1",
+      "headline": "Rex: Mitchell Hashimoto's New Terminal Built for AI Coding Agents",
+      "sourceLinks": [
+        {
+          "title": "Rex: Mitchell Hashimoto's New Terminal Built for AI Coding Agents",
+          "url": "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-09T22:30:40Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, coding agent.",
+      "tags": [
+        "agent",
+        "coding agent"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 2,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "running-local-llms-like-qwen-inside-datasette-to-2",
+      "headline": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "sourceLinks": [
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-12-09T23:56:27+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to se…",
+        "In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps.",
+        "Since these are local models, all of this can run entirely offline once the models themselves have been i"
+      ],
+      "whyItMatters": "Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens.",
+      "module": "tools-skills-plugins-mcp",
+      "secondaryModules": [
+        "model-efficiency-compression",
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched Skills, Plugins & MCP on: plugin.",
+      "tags": [
+        "plugin"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "datasette-llama-server-mac-1-1-1a0-3",
+      "headline": "datasette-llama-server-mac 1.1.1a0",
+      "sourceLinks": [
+        {
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-12-09T22:58:54+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and…",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens.",
+      "module": "tools-skills-plugins-mcp",
+      "secondaryModules": [
+        "model-efficiency-compression",
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched Skills, Plugins & MCP on: plugin.",
+      "tags": [
+        "plugin"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "datasette-llama-server-0-1a0-4",
+      "headline": "datasette-llama-server 0.1a0",
+      "sourceLinks": [
+        {
+          "title": "datasette-llama-server 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-12-09T22:49:53+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses varia…",
+        "The server also provides HTTP API endpoints for loading new models and checking on the server status...",
+        "which enabled this new Datasette plugin."
+      ],
+      "whyItMatters": "Relevant to Model Efficiency. Matched Model Efficiency on: gguf, llama.cpp. Read it through that lens.",
+      "module": "model-efficiency-compression",
+      "secondaryModules": [
+        "conversation-context-engineering",
+        "tools-skills-plugins-mcp"
+      ],
+      "moduleRationale": "Matched Model Efficiency on: gguf, llama.cpp.",
+      "tags": [
+        "gguf",
+        "llama.cpp"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "cooperation-bench-tools-are-easy-people-are-hard-5",
+      "headline": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "sourceLinks": [
+        {
+          "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+          "url": "https://arxiv.org/abs/2612.15271v1",
+          "source": "arXiv cs.CL",
+          "type": "paper",
+          "publishedAt": "2026-12-09T16:37:57Z"
+        }
+      ],
+      "summaryBullets": [
+        "An agent can get every tool call right and still fail the job.",
+        "Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle i…",
+        "This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent.",
+      "tags": [
+        "agent"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    }
+  ]
+}
