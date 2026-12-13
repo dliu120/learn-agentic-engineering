@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:15:49.371Z",
+  "curationFlag": "uncurated-fallback",
+  "sourcesUsed": [
+    "Hacker News",
+    "Hacker News (agents)",
+    "arXiv cs.CL",
+    "arXiv cs.LG",
+    "Anthropic (news)",
+    "OpenAI",
+    "Hugging Face",
+    "Simon Willison",
+    "Sebastian Raschka"
+  ],
+  "audio": {
+    "mp3": "/audio/daily/2026-12-13.mp3",
+    "vtt": "/audio/daily/2026-12-13.vtt",
+    "transcript": "Today's AI engineering briefing. Item 1: Qwen Sparse Attention (QSA). Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 2: The Superpowers plugin is probably making your AI coding agent worse. Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens. Item 3: Show HN: A slow SIM game built as an MCP with AI agent as client. Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: mcp. Read it through that lens. Item 4: GPT-6.3 Astra. Relevant to Production Safety & Cost. Matched Production Safety & Cost on: cost. Read it through that lens. Item 5: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens. Item 6: Introducing GPT‑6.3 Astra. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+    "available": true
+  },
+  "lessons": [
+    {
+      "id": "qwen-sparse-attention-qsa-0",
+      "headline": "Qwen Sparse Attention (QSA)",
+      "sourceLinks": [
+        {
+          "title": "Qwen Sparse Attention (QSA)",
+          "url": "https://sebastianraschka.com/llm-architecture-gallery/qwen-sparse-attention/",
+          "source": "Hacker News",
+          "type": "discussion",
+          "publishedAt": "2026-12-13T02:10:18Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News.",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 4,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "the-superpowers-plugin-is-probably-making-your-a-1",
+      "headline": "The Superpowers plugin is probably making your AI coding agent worse",
+      "sourceLinks": [
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-13T00:33:44Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [
+        "tools-skills-plugins-mcp"
+      ],
+      "moduleRationale": "Matched Loop Engineering on: agent, coding agent.",
+      "tags": [
+        "agent",
+        "coding agent"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 7,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "show-hn-a-slow-sim-game-built-as-an-mcp-with-ai--2",
+      "headline": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+      "sourceLinks": [
+        {
+          "title": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+          "url": "https://eremoterra.com/",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-12T23:04:41Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: mcp. Read it through that lens.",
+      "module": "tools-skills-plugins-mcp",
+      "secondaryModules": [
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched Skills, Plugins & MCP on: mcp.",
+      "tags": [
+        "mcp"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 3,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "gpt-6-3-astra-3",
+      "headline": "GPT-6.3 Astra",
+      "sourceLinks": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-12-11T22:30:41+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026?",
+        "It looks like it's a really good one.",
+        "OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
+      ],
+      "whyItMatters": "Relevant to Production Safety & Cost. Matched Production Safety & Cost on: cost. Read it through that lens.",
+      "module": "production-ops-cost-safety-multitenancy",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Production Safety & Cost on: cost.",
+      "tags": [
+        "cost"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "adding-graphql-support-to-datasette-and-assembli-4",
+      "headline": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "sourceLinks": [
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "type": "article",
+          "publishedAt": "2026-12-11T23:52:35+00:00"
+        }
+      ],
+      "summaryBullets": [
+        "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in S…",
+        "The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.",
+        "This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data."
+      ],
+      "whyItMatters": "Relevant to Skills, Plugins & MCP. Matched Skills, Plugins & MCP on: plugin. Read it through that lens.",
+      "module": "tools-skills-plugins-mcp",
+      "secondaryModules": [
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched Skills, Plugins & MCP on: plugin.",
+      "tags": [
+        "plugin"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "introducing-gpt-6-3-astra-5",
+      "headline": "Introducing GPT‑6.3 Astra",
+      "sourceLinks": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "type": "article",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    }
+  ]
+}
