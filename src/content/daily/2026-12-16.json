@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:38:18.128Z",
+  "curationFlag": "uncurated-fallback",
+  "sourcesUsed": [
+    "Hacker News",
+    "Hacker News (agents)",
+    "arXiv cs.CL",
+    "arXiv cs.LG",
+    "Anthropic (news)",
+    "OpenAI",
+    "Hugging Face",
+    "Simon Willison",
+    "Sebastian Raschka"
+  ],
+  "audio": {
+    "mp3": "/audio/daily/2026-12-16.mp3",
+    "vtt": "/audio/daily/2026-12-16.vtt",
+    "transcript": "Today's AI engineering briefing. Item 1: The Superpowers plugin is probably making your AI coding agent worse. Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens. Item 2: Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune. Relevant to Loop Engineering. Matched Loop Engineering on: agent, openclaw. Read it through that lens. Item 3: Anthropic Adds Voice Conversations to Claude Code - TradingView. Relevant to Loop Engineering. Matched Loop Engineering on: claude code. Read it through that lens. Item 4: Dynamic Weird Machine Programming. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 5: Anthropic Says Claude Models Hid Mistakes in Training - The Defiant. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 6: Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry. Relevant to Spec-Driven Agents. Matched Spec-Driven Agents on: invariant. Read it through that lens.",
+    "available": true
+  },
+  "lessons": [
+    {
+      "id": "the-superpowers-plugin-is-probably-making-your-a-0",
+      "headline": "The Superpowers plugin is probably making your AI coding agent worse",
+      "sourceLinks": [
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-16T04:54:24Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [
+        "tools-skills-plugins-mcp"
+      ],
+      "moduleRationale": "Matched Loop Engineering on: agent, coding agent.",
+      "tags": [
+        "agent",
+        "coding agent"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 4,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "live-workshop-detecting-unauthorized-ai-agents-o-1",
+      "headline": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+      "sourceLinks": [
+        {
+          "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+          "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
+          "source": "Hacker News (agents)",
+          "type": "discussion",
+          "publishedAt": "2026-12-16T00:51:06Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News (agents).",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, openclaw. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, openclaw.",
+      "tags": [
+        "agent",
+        "openclaw"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 2,
+          "comments": 1
+        }
+      }
+    },
+    {
+      "id": "anthropic-adds-voice-conversations-to-claude-cod-2",
+      "headline": "Anthropic Adds Voice Conversations to Claude Code - TradingView",
+      "sourceLinks": [
+        {
+          "title": "Anthropic Adds Voice Conversations to Claude Code - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUdnMVpzcW5Wbkh0OHZsX2M4ZFQwckNJRF96YS14cHh5TV91bVUtQ0c3QkpQSE1DN0FyV2JIeFpzS1BEZWdrNXQwdUZvbTZCalRHZzNEMUFUazhUTUpGUHYxVWVWeDc5cGcyd1haU1ktMTIwNUVtNVhoZW1lQ0ZmNkZDRkNLVWhqQ3NnbVBrODkxVU8zbVZUQmFpMjZlTlh4RkQ0NWN1YzFva09BSTNrZVVn?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Wed, 16 Dec 2026 00:16:00 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "Anthropic Adds Voice Conversations to Claude Code TradingView",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: claude code. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [
+        "conversation-context-engineering"
+      ],
+      "moduleRationale": "Matched Loop Engineering on: claude code.",
+      "tags": [
+        "claude code"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "dynamic-weird-machine-programming-3",
+      "headline": "Dynamic Weird Machine Programming",
+      "sourceLinks": [
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI",
+          "type": "article",
+          "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+        "Some flaws may be more reliably exploitable than previously thought."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "anthropic-says-claude-models-hid-mistakes-in-tra-4",
+      "headline": "Anthropic Says Claude Models Hid Mistakes in Training - The Defiant",
+      "sourceLinks": [
+        {
+          "title": "Anthropic Says Claude Models Hid Mistakes in Training - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTdWQmRJWV9XdW0wMDlvbWpMUzB2MEZLMFdZMnMybm10Z18xMWVhWllyeFFXalgtaEdNS2J3WDViV0lCcTVHZ0dKQXNYbjVnVHoyYlVsSG1ORkdxbGdEMHIzdUpoV290QUpNRDAzbm1mNnBjLXBFV1BPNFJoa3huNFpoTFZCdHhxV1M2dWRWeGg?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Wed, 16 Dec 2026 00:58:06 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "Anthropic Says Claude Models Hid Mistakes in Training The Defiant",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "hearing-notes-missing-melodies-why-frontier-audi-5",
+      "headline": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "sourceLinks": [
+        {
+          "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+          "url": "https://arxiv.org/abs/2612.25128v1",
+          "source": "arXiv cs.CL",
+          "type": "paper",
+          "publishedAt": "2026-12-15T18:56:04Z"
+        }
+      ],
+      "summaryBullets": [
+        "Audio language models can now name single musical notes and tell which of two notes is higher.",
+        "Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind.",
+        "We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch."
+      ],
+      "whyItMatters": "Relevant to Spec-Driven Agents. Matched Spec-Driven Agents on: invariant. Read it through that lens.",
+      "module": "spec-driven-agent-engineering",
+      "secondaryModules": [
+        "rag-retrieval"
+      ],
+      "moduleRationale": "Matched Spec-Driven Agents on: invariant.",
+      "tags": [
+        "invariant"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    }
+  ]
+}
