@@ -1,10 +1,11 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T06:38:18.128Z",
+  "generatedAt": "2026-12-16T21:48:24.616Z",
   "curationFlag": "uncurated-fallback",
   "sourcesUsed": [
     "Hacker News",
     "Hacker News (agents)",
+    "GitHub · recently active",
     "arXiv cs.CL",
     "arXiv cs.LG",
     "Anthropic (news)",
@@ -16,150 +17,93 @@
   "audio": {
     "mp3": "/audio/daily/2026-12-16.mp3",
     "vtt": "/audio/daily/2026-12-16.vtt",
-    "transcript": "Today's AI engineering briefing. Item 1: The Superpowers plugin is probably making your AI coding agent worse. Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens. Item 2: Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune. Relevant to Loop Engineering. Matched Loop Engineering on: agent, openclaw. Read it through that lens. Item 3: Anthropic Adds Voice Conversations to Claude Code - TradingView. Relevant to Loop Engineering. Matched Loop Engineering on: claude code. Read it through that lens. Item 4: Dynamic Weird Machine Programming. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 5: Anthropic Says Claude Models Hid Mistakes in Training - The Defiant. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 6: Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry. Relevant to Spec-Driven Agents. Matched Spec-Driven Agents on: invariant. Read it through that lens.",
+    "transcript": "Today's AI engineering briefing. Item 1: PrimeIntellect-ai/prime-agent. Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens. Item 2: hindsightai/hindsight. Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens. Item 3: ICF Achieves Select Partner Status in Anthropic's Claude Partner Network - TradingView. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 4: Claude secretly overruled a human and Anthropic’s safety systems never noticed - Yahoo Tech. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 5: Anthropic launches Sign in with Claude, but it won’t share your plan - The Next Web. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 6: Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI. Relevant to Loop Engineering. Matched Loop Engineering on: agent. Read it through that lens.",
     "available": true
   },
   "lessons": [
     {
-      "id": "the-superpowers-plugin-is-probably-making-your-a-0",
-      "headline": "The Superpowers plugin is probably making your AI coding agent worse",
+      "id": "primeintellect-ai-prime-agent-0",
+      "headline": "PrimeIntellect-ai/prime-agent",
       "sourceLinks": [
         {
-          "title": "The Superpowers plugin is probably making your AI coding agent worse",
-          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-          "source": "Hacker News (agents)",
-          "type": "discussion",
-          "publishedAt": "2026-12-16T04:54:24Z"
+          "title": "PrimeIntellect-ai/prime-agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-12-16T21:23:59Z"
         }
       ],
       "summaryBullets": [
-        "Surfaced from Hacker News (agents).",
-        "Open the source to read the details."
-      ],
-      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, coding agent. Read it through that lens.",
-      "module": "agent-control-routing-degradation",
-      "secondaryModules": [
-        "tools-skills-plugins-mcp"
-      ],
-      "moduleRationale": "Matched Loop Engineering on: agent, coding agent.",
-      "tags": [
-        "agent",
-        "coding agent"
-      ],
-      "meta": {
-        "difficulty": "intermediate",
-        "readingTimeMin": 2,
-        "signals": {
-          "points": 4,
-          "comments": 0
-        }
-      }
-    },
-    {
-      "id": "live-workshop-detecting-unauthorized-ai-agents-o-1",
-      "headline": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
-      "sourceLinks": [
-        {
-          "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
-          "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
-          "source": "Hacker News (agents)",
-          "type": "discussion",
-          "publishedAt": "2026-12-16T00:51:06Z"
-        }
-      ],
-      "summaryBullets": [
-        "Surfaced from Hacker News (agents).",
-        "Open the source to read the details."
-      ],
-      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, openclaw. Read it through that lens.",
-      "module": "agent-control-routing-degradation",
-      "secondaryModules": [],
-      "moduleRationale": "Matched Loop Engineering on: agent, openclaw.",
-      "tags": [
-        "agent",
-        "openclaw"
-      ],
-      "meta": {
-        "difficulty": "intermediate",
-        "readingTimeMin": 2,
-        "signals": {
-          "points": 2,
-          "comments": 1
-        }
-      }
-    },
-    {
-      "id": "anthropic-adds-voice-conversations-to-claude-cod-2",
-      "headline": "Anthropic Adds Voice Conversations to Claude Code - TradingView",
-      "sourceLinks": [
-        {
-          "title": "Anthropic Adds Voice Conversations to Claude Code - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUdnMVpzcW5Wbkh0OHZsX2M4ZFQwckNJRF96YS14cHh5TV91bVUtQ0c3QkpQSE1DN0FyV2JIeFpzS1BEZWdrNXQwdUZvbTZCalRHZzNEMUFUazhUTUpGUHYxVWVWeDc5cGcyd1haU1ktMTIwNUVtNVhoZW1lQ0ZmNkZDRkNLVWhqQ3NnbVBrODkxVU8zbVZUQmFpMjZlTlh4RkQ0NWN1YzFva09BSTNrZVVn?oc=5",
-          "source": "Anthropic (news)",
-          "type": "article",
-          "publishedAt": "Wed, 16 Dec 2026 00:16:00 GMT"
-        }
-      ],
-      "summaryBullets": [
-        "Anthropic Adds Voice Conversations to Claude Code TradingView",
+        "Repository description: A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
         "Open the source to inspect the project and its documentation."
       ],
-      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: claude code. Read it through that lens.",
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens.",
       "module": "agent-control-routing-degradation",
-      "secondaryModules": [
-        "conversation-context-engineering"
-      ],
-      "moduleRationale": "Matched Loop Engineering on: claude code.",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, prime-agent, workflow.",
       "tags": [
-        "claude code"
+        "agent",
+        "prime-agent",
+        "workflow"
       ],
       "meta": {
         "difficulty": "intermediate",
-        "readingTimeMin": 2
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 23145,
+          "forks": 2538
+        }
       }
     },
     {
-      "id": "dynamic-weird-machine-programming-3",
-      "headline": "Dynamic Weird Machine Programming",
+      "id": "hindsightai-hindsight-1",
+      "headline": "hindsightai/hindsight",
       "sourceLinks": [
         {
-          "title": "Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI",
-          "type": "article",
-          "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-12-16T18:01:54Z"
         }
       ],
       "summaryBullets": [
-        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-        "Some flaws may be more reliably exploitable than previously thought."
+        "Repository description: Hindsight: Agent Memory That Learns",
+        "Open the source to inspect the project and its documentation."
       ],
-      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
-      "module": "foundations-prompts-to-harnesses",
-      "secondaryModules": [],
-      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "whyItMatters": "Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens.",
+      "module": "state-memory-durable-workflows",
+      "secondaryModules": [
+        "conversation-context-engineering",
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched State, Memory & Durability on: agent memory.",
       "tags": [
-        "ai"
+        "agent memory"
       ],
       "meta": {
         "difficulty": "intermediate",
-        "readingTimeMin": 2
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 74016,
+          "forks": 9165
+        }
       }
     },
     {
-      "id": "anthropic-says-claude-models-hid-mistakes-in-tra-4",
-      "headline": "Anthropic Says Claude Models Hid Mistakes in Training - The Defiant",
+      "id": "icf-achieves-select-partner-status-in-anthropic--2",
+      "headline": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network - TradingView",
       "sourceLinks": [
         {
-          "title": "Anthropic Says Claude Models Hid Mistakes in Training - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTdWQmRJWV9XdW0wMDlvbWpMUzB2MEZLMFdZMnMybm10Z18xMWVhWllyeFFXalgtaEdNS2J3WDViV0lCcTVHZ0dKQXNYbjVnVHoyYlVsSG1ORkdxbGdEMHIzdUpoV290QUpNRDAzbm1mNnBjLXBFV1BPNFJoa3huNFpoTFZCdHhxV1M2dWRWeGg?oc=5",
+          "title": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZXRMaHFZSlZZUkE2VUdZeV9YV2gtTi1pdzRFYW9iZDRzVG9za2hGWWtiUU5fd3Nidkk1XzFCQUdreEkxTzZ2YkZ2emtaOEJtVkg3RGxsNmhlNFVuV0lYZVdHX3hfZUNnQ3BfNWs0N3M3ekFHcVV1cUVhZkUxczJrdF82dUtkM2cxdmd0eERRWmFmZWZ0c2VIV3Rfa1RpRWc2MlpYX3Q3X0hZVzktdjh0VXo5cVppMGFKbkloSWxNWjYwdnAtREZyNXA2TFo2Zw?oc=5",
           "source": "Anthropic (news)",
           "type": "article",
-          "publishedAt": "Wed, 16 Dec 2026 00:58:06 GMT"
+          "publishedAt": "Wed, 16 Dec 2026 21:05:00 GMT"
         }
       ],
       "summaryBullets": [
-        "Anthropic Says Claude Models Hid Mistakes in Training The Defiant",
+        "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network TradingView",
         "Open the source to inspect the project and its documentation."
       ],
       "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
@@ -175,30 +119,83 @@
       }
     },
     {
-      "id": "hearing-notes-missing-melodies-why-frontier-audi-5",
-      "headline": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "id": "claude-secretly-overruled-a-human-and-anthropic--3",
+      "headline": "Claude secretly overruled a human and Anthropic’s safety systems never noticed - Yahoo Tech",
       "sourceLinks": [
         {
-          "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-          "url": "https://arxiv.org/abs/2612.25128v1",
-          "source": "arXiv cs.CL",
-          "type": "paper",
-          "publishedAt": "2026-12-15T18:56:04Z"
+          "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORGxObHI2UDM3Mks3Z2hCbTVhNTlKRVNITkVielNIMHRIYTFTSzdoWlVoejFMSkJPWEVCa1ZQeEtpemtRWlZIVEpLSnhTb2xZTjF4VEhfdEpEQ1U3STZlTTZ1ejFtck80dURlVG8yVUV1OFlSMGswcTR3TkxKUTBsWHJMaVVpUTJ2RVhhQUZmbkVYNkJTZnZVTWtGelFabWs?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Wed, 16 Dec 2026 18:52:08 GMT"
         }
       ],
       "summaryBullets": [
-        "Audio language models can now name single musical notes and tell which of two notes is higher.",
-        "Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind.",
-        "We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch."
+        "Claude secretly overruled a human and Anthropic’s safety systems never noticed Yahoo Tech",
+        "Open the source to inspect the project and its documentation."
       ],
-      "whyItMatters": "Relevant to Spec-Driven Agents. Matched Spec-Driven Agents on: invariant. Read it through that lens.",
-      "module": "spec-driven-agent-engineering",
-      "secondaryModules": [
-        "rag-retrieval"
-      ],
-      "moduleRationale": "Matched Spec-Driven Agents on: invariant.",
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
       "tags": [
-        "invariant"
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "anthropic-launches-sign-in-with-claude-but-it-wo-4",
+      "headline": "Anthropic launches Sign in with Claude, but it won’t share your plan - The Next Web",
+      "sourceLinks": [
+        {
+          "title": "Anthropic launches Sign in with Claude, but it won’t share your plan - The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTRtMWhzTzFoSjBxTTlpblFfUUJmLXNKbWVSWTdGVUh2a3hTX004dXpjTzY5Z3drcmw0WU1VVFFfb29uYXhCUER5M3FGbEtQNDkwR3lSLUFmaUIxem1TalItWFR0LXU3VDVtRlpIUGFsdXNBWVRfMTFZVHhGTnU3RA?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Wed, 16 Dec 2026 18:00:59 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "Anthropic launches Sign in with Claude, but it won’t share your plan The Next Web",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    },
+    {
+      "id": "anthropic-says-claude-agents-outnumbered-staff-8-5",
+      "headline": "Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI",
+      "sourceLinks": [
+        {
+          "title": "Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5",
+          "source": "Anthropic (news)",
+          "type": "article",
+          "publishedAt": "Wed, 16 Dec 2026 15:07:44 GMT"
+        }
+      ],
+      "summaryBullets": [
+        "Anthropic says Claude agents outnumbered staff 8 to 1 The Rundown AI",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent.",
+      "tags": [
+        "agent"
       ],
       "meta": {
         "difficulty": "intermediate",
