@@ -108,6 +108,9 @@ describe('mapModule', () => {
   it('maps LangGraph items to graph engineering', () => {
     expect(mapModule(mk({ title: 'LangGraph parallel workers and state graph' })).module).toBe('graph-workflow-engineering');
   });
+  it('maps chief and delegation items to graph engineering', () => {
+    expect(mapModule(mk({ title: 'Chief coordinator and worker thread delegation' })).module).toBe('graph-workflow-engineering');
+  });
   it('maps spec-driven agent items to the specification module', () => {
     expect(mapModule(mk({ title: 'Spec-driven agent engineering' })).module).toBe('spec-driven-agent-engineering');
   });

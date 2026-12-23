@@ -8,8 +8,8 @@ summary: "Check that you can model dependencies, shared state, parallel work, cy
 estimatedMinutes: 10
 prerequisites:
   - moduleId: graph-workflow-engineering
-    lessonId: graph-state-parallelism
-    label: "Typed State, Parallel Work, and Human Gates"
+    lessonId: chief-and-delegation
+    label: "Chief and Delegation: Routing Without Executing"
 references: []
 deepDiveTopics: []
 objectives:
@@ -56,6 +56,25 @@ quiz:
       - { left: "State", right: "Shared typed data" }
       - { left: "Reducer", right: "Parallel write merge rule" }
     explanation: "These are the core pieces of an executable graph."
+  - id: g5
+    type: mcq
+    question: "Why does a Chief delegate independent tasks with the original ask ID instead of rewriting them and polling for results?"
+    options:
+      - "It preserves the owner's exact intent, keeps routing context clean, and relies on async wakeups instead of wasted turns"
+      - "It lets the Chief execute shell commands faster"
+      - "It guarantees workers never need human approval"
+      - "It removes the need for isolated worktrees"
+    correct: 0
+    explanation: "Verbatim ask forwarding prevents paraphrase drift, and event-driven wakeups keep the Chief thin and responsive while workers run in parallel."
+  - id: g6
+    type: matching
+    question: "Match each delegation role or state to its boundary."
+    pairs:
+      - { left: "Chief", right: "Routes, tracks, and summarizes without executing domain work" }
+      - { left: "Worker thread", right: "Runs one scoped task in an isolated context and workspace" }
+      - { left: "Blocked state", right: "Waits on owner input or approval—never answered by Chief" }
+      - { left: "Nested orchestrator", right: "Manages its own sub-workers and reports once back to Chief" }
+    explanation: "Clear ownership boundaries keep routing, execution, human authority, and large-job fan-out separate."
 isModuleGate: true
 ---
 

@@ -20,6 +20,7 @@ export const vizRegistry: Record<string, () => Promise<VizModule>> = {
   'engineering-stages': () => import('./engineering-stages'),
   'control-structures': () => import('./control-structures'),
   'graph-orchestration': () => import('./graph-orchestration'),
+  'chief-delegation': () => import('./chief-delegation'),
   'mcp-architecture': () => import('./mcp-architecture'),
   'stateful-execution': () => import('./stateful-execution'),
   'spec-cycle': () => import('./spec-cycle'),

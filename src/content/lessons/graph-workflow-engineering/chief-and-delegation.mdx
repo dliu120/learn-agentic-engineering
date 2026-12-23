@@ -1,0 +1,215 @@
+---
+moduleId: graph-workflow-engineering
+lessonId: chief-and-delegation
+title: "Chief and Delegation: Routing Without Executing"
+order: 3
+topicNumbers: [25]
+summary: "Separate a thin, routing-only Chief from isolated worker threads using verbatim ask forwarding, async reports, and strict approval boundaries."
+estimatedMinutes: 16
+prerequisites:
+  - moduleId: graph-workflow-engineering
+    lessonId: graph-state-parallelism
+    label: "Typed State, Parallel Work, and Human Gates"
+references:
+  - title: "How we built our multi-agent research system"
+    url: "https://www.anthropic.com/engineering/multi-agent-research-system"
+    source: "Anthropic Engineering"
+  - title: "Building Effective Agents"
+    url: "https://www.anthropic.com/engineering/building-effective-agents"
+    source: "Anthropic Engineering"
+  - title: "LangGraph Overview"
+    url: "https://docs.langchain.com/oss/python/langgraph/overview"
+    source: "LangChain Docs"
+  - title: "Multi-agent subagents"
+    url: "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents"
+    source: "LangChain Docs"
+  - title: "Agents SDK Handoffs"
+    url: "https://openai.github.io/openai-agents-python/handoffs/"
+    source: "OpenAI Agents SDK"
+deepDiveTopics:
+  - "Chief vs. nested orchestrator / swarm"
+  - "Fast lane vs. cold worker boot"
+objectives:
+  - "Explain why a Chief separates routing, tracking, and synthesis from task execution"
+  - "Write a delegation contract with verbatim ask forwarding, minimal scope, and non-blocking dispatch"
+  - "Keep blocking human approvals and worker questions distinct from routine status updates"
+  - "Choose among shared-state nodes, handoffs, Chief + delegation, and nested orchestrators"
+hasAudio: false
+visualizations:
+  - title: "Chief and delegation lifecycle"
+    summary: "An owner sends a compound ask tagged with an ask ID to a routing-only Chief. Chief fans out parallel isolated workers and an orchestrator thread without polling; workers run in separate worktrees, wake Chief asynchronously with done or blocked statuses, and Chief summarizes outcomes while escalating Worker B's approval straight to the owner."
+quiz:
+  - id: q1
+    type: mcq
+    question: "Why should a Chief forward the owner's original ask by ID (or exact text) instead of paraphrasing it into a new prompt?"
+    options:
+      - "Paraphrasing silently drops constraints, tone, and edge cases—creating telephone-game drift"
+      - "Workers cannot read natural-language instructions"
+      - "Forwarding an ID eliminates the need for worker tool permissions"
+      - "Exact text always fits in fewer tokens than a summary"
+    correct: 0
+    explanation: "When a coordinator rewrites the user's request, subtle requirements vanish before execution begins. Forward the original ask verbatim and add only the one line of routing context the worker cannot know."
+  - id: q2
+    type: mcq
+    question: "A delegated worker thread pauses because it needs the owner to approve a destructive command. What should the Chief do?"
+    options:
+      - "Surface that the worker is blocked waiting on the owner, without approving or answering for them"
+      - "Approve the command so parallel work finishes faster"
+      - "Message the worker to skip the confirmation step"
+      - "Archive the blocked thread and start a fresh one"
+    correct: 0
+    explanation: "The Chief is a routing and reporting layer, not a substitute for human authority. Blocked approvals belong in front of the owner—never answered by the coordinator or buried in routine summaries."
+  - id: q3
+    type: multi
+    question: "Which capabilities belong on a routing-only Chief?"
+    options:
+      - "List projects and active worker threads"
+      - "Delegate a new ask to a scoped worker thread"
+      - "Send a follow-up to an existing non-blocked thread"
+      - "Run arbitrary shell commands to fix a quick bug itself"
+      - "Edit repository files directly when a change looks small"
+    correct: [0, 1, 2]
+    explanation: "Keeping execution tools off the Chief preserves context hygiene, least privilege, and parallelism. Even 'small' edits belong in a worker with its own isolated workspace and verification."
+  - id: q4
+    type: ordering
+    question: "Put the asynchronous Chief-and-delegation lifecycle in order."
+    options:
+      - "Receive a tagged ask with an explicit ask ID"
+      - "Inspect projects/threads and delegate independent parts in parallel"
+      - "End the turn immediately without polling"
+      - "Wake on structured worker reports (done, blocked, exhausted, failed)"
+      - "Synthesize a concise summary with links back to each worker"
+    correct: [0, 1, 2, 3, 4]
+    explanation: "Event-driven wakeups keep the Chief idle and cheap while workers execute independently in isolated contexts."
+isModuleGate: false
+---
+
+import VizWrapper from '@/components/viz/VizWrapper.astro';
+import ConceptCard from '@/components/ui/ConceptCard.astro';
+import KeyInsightCallout from '@/components/ui/KeyInsightCallout.astro';
+import MisconceptionFlip from '@/components/ui/MisconceptionFlip.astro';
+import FailureModeList from '@/components/ui/FailureModeList.astro';
+import TradeoffTable from '@/components/ui/TradeoffTable.astro';
+import DeepDive from '@/components/ui/DeepDive.astro';
+
+<ConceptCard title="One thin front door, many isolated workers" tag="mental model">
+
+A **Chief** (or routing coordinator) is a single persistent chat over all of a user's projects and
+active work. Its job is strictly **four things**:
+
+1. **Route** each new ask to the right project and worker thread—or a follow-up to the thread that already owns the topic.
+2. **Track** active threads, projects, and which work is running, done, or blocked.
+3. **Escalate** questions and approval gates straight back to the owner.
+4. **Synthesize** asynchronous worker reports into brief, linked updates.
+
+It deliberately holds **no execution tools**—no shell, no file edits, no answering domain questions itself.
+
+</ConceptCard>
+
+<KeyInsightCallout>
+If a coordinator can "just do this one quick edit itself," it will—pulling noisy logs into the
+routing window, bypassing worktree isolation, and blocking every other ask behind one turn.
+</KeyInsightCallout>
+
+<VizWrapper
+  name="chief-delegation"
+  title="Chief and delegation lifecycle"
+  summary="An owner sends a compound ask tagged with an ask ID to a routing-only Chief. Chief fans out parallel isolated workers and an orchestrator thread without polling; workers execute independently, wake Chief asynchronously with done or blocked statuses, and Chief summarizes outcomes while escalating Worker B's approval straight to the owner."
+  height={390}
+/>
+
+## Why separate the Chief from workers?
+
+Multi-agent overhead only pays off when the boundary buys something real. The Chief-and-delegation
+split buys four properties at once:
+
+- **Context hygiene:** Raw diffs, stack traces, and search dumps stay inside each worker's context window. The Chief's context holds only titles, IDs, statuses, and concise reports—so it stays fast and coherent across dozens of tasks.
+- **True parallelism:** When one message contains two independent asks, the Chief dispatches both workers in the same turn. Each gets its own branch or git worktree so edits never collide.
+- **Clear ownership and follow-ups:** Every topic maps to one thread handle. A follow-up ("also add a test for that") goes to the owning thread via its ID rather than restarting from scratch, while a genuinely new ask spawns a fresh thread.
+- **Least privilege:** The always-on front door holds only thread and project tools; full execution credentials live only inside scoped worker threads (and behind their approval gates).
+
+## Compare the four multi-agent shapes
+
+<TradeoffTable
+  headers={['Pattern', 'Who holds control', 'Best fit']}
+  rows={[
+    ['Shared-state graph node', 'One deterministic runtime with typed state and reducers', 'Tightly coupled steps where central auditability and budgets come first'],
+    ['Handoff', 'Control transfers directly to the specialist agent', 'Conversational flows where the user should talk straight to the specialist'],
+    ['Chief + delegation', 'Chief stays the single user-facing thread and spawns isolated background workers', 'Many parallel tasks across repos or projects needing async report-back and one inbox'],
+    ['Nested orchestrator / swarm', 'A delegated worker owns its own sub-workers, checks, and reviewers', 'One large job that needs internal fan-out and verification without cluttering Chief'],
+  ]}
+/>
+
+## Anatomy of a clean delegation contract
+
+A sloppy delegation ("go fix the login thing I think") causes silent drift. A solid delegation
+contract has five parts:
+
+1. **Verbatim ask forwarding (by ID or exact quote):** Tag incoming user messages with a stable identifier (e.g., `[a3]`). The runtime attaches the user's original words verbatim to the worker thread so the Chief never retypes or paraphrases them.
+2. **Minimal routing note:** Add only what the worker cannot see—such as *"Your part: the login redirect"* when one compound message splits into two parallel asks. Do not invent extra requirements or break one coherent ask into artificial micro-steps.
+3. **Explicit target scope:** Name the project, repository (or scratch directory), worktree/branch policy, and optional harness/model/machine overrides. Leave unspecified fields on project defaults.
+4. **Non-blocking dispatch:** Start the worker and **end the turn immediately**. Never sit in a polling loop checking status; the runtime wakes the Chief when a worker reports back.
+5. **Typed report-back:** Workers return distinct outcomes—`done`, `blocked`, `exhausted`, or `failed`—plus a concise summary. The Chief distills that into one or two sentences (what changed or was found, plus the one thing the owner must know) and references each thread by its traceable handle or link.
+
+## The approval boundary and attention queue
+
+Not every worker message is routine status:
+
+- **Routine updates** (`done`, progress milestones) can be summarized concisely in one or two sentences.
+- **Blocking prompts** (tool approvals, secret requests, clarifying questions) **require human authority**. The worker enters a `blocked` state and rejects further coordinator messages until the owner responds.
+
+Treat blocking approvals as a **dedicated attention queue**, separate from routine status recaps.
+Mixing three waiting permissions into a single summary paragraph hides blockers and invites
+mistakes. And never auto-archive a finished thread on the Chief's initiative—completed work stays
+visible until the owner reviews it (or its pull request merges).
+
+<MisconceptionFlip
+  claim={"A strong Chief should answer easy questions directly and only delegate hard ones."}
+  correction={"Letting a general Chief execute domain tasks blurs tool permissions and bloats routing context. If instant trivial lookups matter, add a strictly read-only, host-mediated fast lane with zero filesystem, shell, or mutation access—or delegate cleanly."}
+/>
+
+<MisconceptionFlip
+  claim={"Good delegation means breaking every request into a detailed step-by-step plan inside the Chief."}
+  correction={"Over-specifying steps removes the worker's judgment and multiplies coordination cost. Split only genuinely independent asks; let a full coding worker plan and verify its own single coherent task."}
+/>
+
+<FailureModeList
+  title="Chief and delegation failure modes"
+  items={[
+    "Telephone-game drift: the Chief paraphrases the user's request and silently drops a constraint or edge case.",
+    "Coordinator sprawl: the Chief accumulates execution tools, runs commands itself, and stalls behind noisy logs.",
+    "Polling loops: the Chief spends turns repeatedly checking thread status instead of yielding for an async wakeup.",
+    "Buried blockers: waiting approvals or secret prompts get folded into routine summaries where the owner misses them.",
+    "Middle-manager tax: cold-booting a full worker thread (seconds of latency plus extra tokens) for a trivial status check or lookup.",
+    "Blind trust in 'done': summarizing a worker's completion claim without surfacing whether tests ran, failed, or were skipped.",
+  ]}
+/>
+
+<DeepDive title="Chief vs. nested orchestrator (swarm)">
+
+A Chief is **never** a swarm manager. If one task is large enough to need five parallel implementers,
+a verification loop, and an independent reviewer, the Chief delegates that **entire job** to one
+orchestrator thread.
+
+The orchestrator owns its own child workers, work scopes, review verdicts, and task board—and sends
+the Chief **one** rolled-up report when the job finishes or blocks. That keeps a single Chief
+responsive even when ten multi-agent jobs run across different projects at once.
+
+</DeepDive>
+
+<DeepDive title="Fast lane vs. cold worker boot">
+
+A pure routing-only Chief guarantees clean isolation, but creates noticeable latency for quick
+read-only questions ("what's running right now?" or a simple lookup) when every turn cold-boots a
+worker thread.
+
+Production assistants often pair the Chief with a narrow **fast lane**:
+
+- Read-only, curated status summaries (title, state, timestamp—no raw transcripts or secrets).
+- Fixed-schema, host-mediated lookups (no raw sockets, shell, or filesystem access).
+- Clean escalation that forwards the **raw user input** to the Chief if real work is needed.
+
+The safety invariant stays intact: the fast lane can answer quickly without ever gaining execution
+or approval power.
+
+</DeepDive>
