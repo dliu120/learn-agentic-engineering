@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T19:33:58.492Z",
+  "curationFlag": "uncurated-fallback",
+  "sourcesUsed": [
+    "Hacker News",
+    "Hacker News (agents)",
+    "GitHub · recently active",
+    "arXiv cs.CL",
+    "arXiv cs.LG",
+    "Anthropic (news)",
+    "OpenAI",
+    "Hugging Face",
+    "Simon Willison",
+    "Sebastian Raschka"
+  ],
+  "audio": {
+    "mp3": "/audio/daily/2026-12-24.mp3",
+    "vtt": "/audio/daily/2026-12-24.vtt",
+    "transcript": "Today's AI engineering briefing. Item 1: hindsightai/hindsight. Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens. Item 2: PrimeIntellect-ai/prime-agent. Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens. Item 3: TIL: MacBooks are accessible from Claude Mobile with lid closed. Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens. Item 4: Universal Llama.cpp Model Loader. Relevant to Model Efficiency. Matched Model Efficiency on: llama.cpp. Read it through that lens. Item 5: affaan-m/ECC. Relevant to Loop Engineering. Matched Loop Engineering on: agent, agent harness, claude code, opencode. Read it through that lens. Item 6: Marlin: Recurrent KV Memory for Looped Language Models. Relevant to Conversation Engineering. Matched Conversation Engineering on: memory. Read it through that lens.",
+    "available": true
+  },
+  "lessons": [
+    {
+      "id": "hindsightai-hindsight-0",
+      "headline": "hindsightai/hindsight",
+      "sourceLinks": [
+        {
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-12-24T17:09:17Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: Hindsight: Agent Memory That Learns",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to State, Memory & Durability. Matched State, Memory & Durability on: agent memory. Read it through that lens.",
+      "module": "state-memory-durable-workflows",
+      "secondaryModules": [
+        "conversation-context-engineering",
+        "agent-control-routing-degradation"
+      ],
+      "moduleRationale": "Matched State, Memory & Durability on: agent memory.",
+      "tags": [
+        "agent memory"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 76226,
+          "forks": 9295
+        }
+      }
+    },
+    {
+      "id": "primeintellect-ai-prime-agent-1",
+      "headline": "PrimeIntellect-ai/prime-agent",
+      "sourceLinks": [
+        {
+          "title": "PrimeIntellect-ai/prime-agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-12-24T16:59:11Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+        "Open the source to inspect the project and its documentation."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, prime-agent, workflow. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Loop Engineering on: agent, prime-agent, workflow.",
+      "tags": [
+        "agent",
+        "prime-agent",
+        "workflow"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 23311,
+          "forks": 2555
+        }
+      }
+    },
+    {
+      "id": "til-macbooks-are-accessible-from-claude-mobile-w-2",
+      "headline": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "sourceLinks": [
+        {
+          "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+          "url": "https://news.ycombinator.com/item?id=51039415",
+          "source": "Hacker News",
+          "type": "discussion",
+          "publishedAt": "2026-12-24T16:15:40Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News.",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Prompt Engineering. No strong keyword match; defaulted to prompt engineering. Read it through that lens.",
+      "module": "foundations-prompts-to-harnesses",
+      "secondaryModules": [],
+      "moduleRationale": "No strong keyword match; defaulted to prompt engineering.",
+      "tags": [
+        "ai"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 1,
+          "comments": 2
+        }
+      }
+    },
+    {
+      "id": "universal-llama-cpp-model-loader-3",
+      "headline": "Universal Llama.cpp Model Loader",
+      "sourceLinks": [
+        {
+          "title": "Universal Llama.cpp Model Loader",
+          "url": "https://github.com/CosmicLaca/local_llama",
+          "source": "Hacker News",
+          "type": "discussion",
+          "publishedAt": "2026-12-24T16:24:26Z"
+        }
+      ],
+      "summaryBullets": [
+        "Surfaced from Hacker News.",
+        "Open the source to read the details."
+      ],
+      "whyItMatters": "Relevant to Model Efficiency. Matched Model Efficiency on: llama.cpp. Read it through that lens.",
+      "module": "model-efficiency-compression",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Model Efficiency on: llama.cpp.",
+      "tags": [
+        "llama.cpp"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "points": 1,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "id": "affaan-m-ecc-4",
+      "headline": "affaan-m/ECC",
+      "sourceLinks": [
+        {
+          "title": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · recently active",
+          "type": "repository",
+          "publishedAt": "2026-12-23T12:51:01Z"
+        }
+      ],
+      "summaryBullets": [
+        "Repository description: The agent harness performance optimization system.",
+        "Repository description: Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      ],
+      "whyItMatters": "Relevant to Loop Engineering. Matched Loop Engineering on: agent, agent harness, claude code, opencode. Read it through that lens.",
+      "module": "agent-control-routing-degradation",
+      "secondaryModules": [
+        "tools-skills-plugins-mcp",
+        "production-ops-cost-safety-multitenancy"
+      ],
+      "moduleRationale": "Matched Loop Engineering on: agent, agent harness, claude code, opencode.",
+      "tags": [
+        "agent",
+        "agent harness",
+        "claude code",
+        "opencode"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2,
+        "signals": {
+          "stars": 327942,
+          "forks": 47814
+        }
+      }
+    },
+    {
+      "id": "marlin-recurrent-kv-memory-for-looped-language-m-5",
+      "headline": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "sourceLinks": [
+        {
+          "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+          "url": "https://arxiv.org/abs/2612.39723v1",
+          "source": "arXiv cs.CL",
+          "type": "paper",
+          "publishedAt": "2026-12-23T18:46:32Z"
+        }
+      ],
+      "summaryBullets": [
+        "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT).",
+        "This failure stems from two bottlenecks.",
+        "Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt."
+      ],
+      "whyItMatters": "Relevant to Conversation Engineering. Matched Conversation Engineering on: memory. Read it through that lens.",
+      "module": "conversation-context-engineering",
+      "secondaryModules": [],
+      "moduleRationale": "Matched Conversation Engineering on: memory.",
+      "tags": [
+        "memory"
+      ],
+      "meta": {
+        "difficulty": "intermediate",
+        "readingTimeMin": 2
+      }
+    }
+  ]
+}
