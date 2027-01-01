@@ -46,6 +46,20 @@ _Avoid_: Agent loop prompting
 Designing a workflow as explicit nodes, state, and edges with branches, parallel work, joins, cycles, subgraphs, and human gates.
 _Avoid_: Multi-agent prompting, visual orchestration
 
+## Multi-Agent Coordination
+
+**Chief (Coordinator)**:
+A single persistent, routing-only agent entry point across a user's projects and worker threads. It decomposes independent asks, dispatches work, tracks ownership, and summarizes outcomes—without executing file edits, shell commands, or domain work itself, and without answering blocked human-approval prompts on a worker's behalf.
+_Avoid_: Monolithic super-agent, swarm worker
+
+**Delegation**:
+Assigning a bounded task to an isolated worker thread with the original ask forwarded verbatim (by ID or exact text), explicit target scope, and asynchronous report-back rather than polling.
+_Avoid_: Prompt paraphrasing, silent handoff
+
+**Worker Thread**:
+An isolated agent execution with its own context window, toolset, and workspace (such as a branch or worktree) that performs a delegated task and returns a structured status report (`done`, `blocked`, `exhausted`, or `failed`).
+_Avoid_: Shared scratchpad, hidden sub-loop
+
 ## Capability Layer
 
 **Tool**:

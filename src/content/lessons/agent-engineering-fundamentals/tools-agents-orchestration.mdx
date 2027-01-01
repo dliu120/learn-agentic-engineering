@@ -147,6 +147,11 @@ tool set, parallelize independent tasks, or map responsibility to different serv
 If the agents share the same context, tools, policy, and owner and run sequentially, separate
 names may add ceremony without adding a useful boundary.
 
+One concrete form of this boundary is the **Chief and delegation** pattern: a thin, routing-only
+Chief forwards asks verbatim to isolated worker threads and wakes asynchronously on their reports
+instead of doing the work itself. **Stage 5 (Graph Engineering)** covers that architecture and its
+failure modes in detail.
+
 </DeepDive>
 
 <FailureModeList

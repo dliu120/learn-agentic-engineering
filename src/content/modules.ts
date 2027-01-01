@@ -159,15 +159,16 @@ export const MODULES: ModuleMeta[] = [
     why: 'Graphs make dependencies, waiting, retries, and failure ownership visible.',
     track: 'core-stages',
     prerequisites: ['agent-control-routing-degradation'],
-    estimatedSessions: '2–3 sessions',
+    estimatedSessions: '3 sessions',
     topicNumbers: [23, 24, 25],
     objectives: [
       'Model workflows as nodes, edges, typed state, and termination conditions',
       'Use parallel branches and joins without creating race conditions',
       'Add checkpoints and human approval without hiding control flow',
       'Choose shared-state nodes or multi-agent handoffs based on isolation and ownership needs',
+      'Design a Chief-and-delegation layer with isolated workers, verbatim ask forwarding, async reports, and human escalation',
     ],
-    keywords: ['langgraph', 'stategraph', 'graph workflow', 'dag', 'directed acyclic graph', 'multi-agent', 'handoff', 'orchestrator-worker', 'parallel workers', 'state machine', 'subgraph'],
+    keywords: ['langgraph', 'stategraph', 'graph workflow', 'dag', 'directed acyclic graph', 'multi-agent', 'handoff', 'orchestrator-worker', 'parallel workers', 'state machine', 'subgraph', 'chief', 'chief of staff', 'coordinator', 'delegation', 'supervisor', 'worker thread', 'async report'],
   },
   {
     id: 'tools-skills-plugins-mcp',
